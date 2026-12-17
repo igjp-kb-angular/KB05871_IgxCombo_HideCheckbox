@@ -1,7 +1,6 @@
-const division = {
+const division: Record<string, string[]> = {
   "New England 01": ["Connecticut", "Maine", "Massachusetts"],
   "New England 02": ["New Hampshire", "Rhode Island", "Vermont"],
-  // tslint:disable-next-line:object-literal-sort-keys
   "Mid-Atlantic": ["New Jersey", "New York", "Pennsylvania"],
   "East North Central 02": ["Michigan", "Ohio", "Wisconsin"],
   "East North Central 01": ["Illinois", "Indiana"],
